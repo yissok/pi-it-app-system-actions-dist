@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1",
+  "app": "pi-it-app-system-actions",
+  "global": "__sveltekit_1nc2y2f",
+  "start": "_app/immutable/entry/start.BBxsq2eh.js",
+  "appEntry": "_app/immutable/entry/app.BsAzNB10.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1/_app/immutable/entry/start.BBxsq2eh.js",
+    "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1/_app/immutable/chunks/D6Ve_QgC.js",
+    "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1/_app/immutable/chunks/CBx5jfjb.js",
+    "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1/_app/immutable/chunks/CDNI4GtL.js",
+    "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1/_app/immutable/entry/app.BsAzNB10.js",
+    "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1/_app/immutable/chunks/B6lX4gIk.js",
+    "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1/_app/immutable/chunks/HJf4P8xx.js",
+    "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1/_app/immutable/chunks/CmJG2gnh.js",
+    "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1/_app/immutable/chunks/BKI0DvbF.js",
+    "https://yissok.github.io/pi-it-app-system-actions-dist/releases/881b2e4ede164cf16d8c87d109f16006a9ea25aa-51650595028-1/_app/immutable/nodes/0.mqWgXZif.js"
+  ],
+  "social": {
+    "title": "Pi IT System Actions",
+    "description": "Manage the daily shutdown schedule on pi-it."
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
